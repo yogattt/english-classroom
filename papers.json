@@ -106,6 +106,26 @@
         "写作迁移"
       ],
       "href": "papers/reaching-for-the-stars/index.html"
+    },
+    {
+      "id": "hats-off",
+      "title": "Hats off, gentlemen! · 从肖邦的琴声，到赛场的掌声",
+      "subject": "英语",
+      "grade": "九年级",
+      "term": "九年级上册 · Unit 7 Section B",
+      "addedOn": "2026-12-14",
+      "description": "从肖邦与波兰民乐讲到赛场上的公平和尊重。听原句、辨词义、练搭配，再用英语说出你敬佩的人和理由。",
+      "scope": "教材 P.66–69 · 16 个镜头 · 11 道词句练习 · 8 道随堂题 · 3 道离堂题 · 双人口语",
+      "unitCount": 16,
+      "exerciseCount": 22,
+      "hasWriting": false,
+      "tags": [
+        "词汇与表达",
+        "肖邦",
+        "构词法",
+        "口语练习"
+      ],
+      "href": "papers/hats-off/index.html"
     }
   ]
 }

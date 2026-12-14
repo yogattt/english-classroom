@@ -4,6 +4,8 @@
 
 当前课件：
 
+- [Hats off, gentlemen! · 从肖邦的琴声，到赛场的掌声](https://yogattt.github.io/english-classroom/papers/hats-off/) · [教师手卡](https://yogattt.github.io/english-classroom/papers/hats-off/teacher.html)
+
 - [Reaching for the Stars · 追逐星辰](https://yogattt.github.io/english-classroom/papers/reaching-for-the-stars/)
 
 - [被动语态精讲与专项训练](https://yogattt.github.io/english-classroom/papers/passive-voice-workshop/)
