@@ -126,6 +126,28 @@
         "口语练习"
       ],
       "href": "papers/hats-off/index.html"
+    },
+    {
+      "id": "grade9-english-2026-autumn-02",
+      "title": "2026年秋季九年级英语练习（二）· 从雨伞到太空",
+      "subject": "英语",
+      "grade": "九年级",
+      "term": "2026年秋季",
+      "addedOn": "2026-12-23",
+      "description": "从西湖边的雨伞讲到月壤制水和火星探索。逐题定位原文证据，配合主题插图、长句拆解与读写练习。",
+      "scope": "原卷第2—8页 · 第22—71题与书面表达",
+      "unitCount": 8,
+      "exerciseCount": 50,
+      "hasWriting": true,
+      "tags": [
+        "完形填空",
+        "阅读理解",
+        "六选五",
+        "选词填空",
+        "任务型阅读",
+        "作文"
+      ],
+      "href": "papers/grade9-english-2026-autumn-02/index.html"
     }
   ]
 }
