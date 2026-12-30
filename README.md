@@ -4,6 +4,8 @@
 
 当前课件：
 
+- [Unit 7 Feel the Rhythm · 音乐主题写作课](https://yogattt.github.io/english-classroom/papers/feel-the-rhythm/)
+
 - [2026年秋季九年级英语练习（二）· 从雨伞到太空](https://yogattt.github.io/english-classroom/papers/grade9-english-2026-autumn-02/)
 
 - [Hats off, gentlemen! · 从肖邦的琴声，到赛场的掌声](https://yogattt.github.io/english-classroom/papers/hats-off/) · [教师手卡](https://yogattt.github.io/english-classroom/papers/hats-off/teacher.html)

@@ -148,6 +148,28 @@
         "作文"
       ],
       "href": "papers/grade9-english-2026-autumn-02/index.html"
+    },
+    {
+      "id": "feel-the-rhythm",
+      "title": "Unit 7 Feel the Rhythm · 音乐主题写作课",
+      "subject": "英语",
+      "grade": "九年级",
+      "term": "九年级上册 · Unit 7 写作",
+      "addedOn": "2026-12-30",
+      "description": "从一句感受写到一篇短文。练写感谢信、音乐节邀请函、个人喜好、音乐的力量和难忘的音乐经历，配逐段精读、计时写作与同伴互评。",
+      "scope": "5 个写作话题 · 15 篇分层范文 · 15 道句式练习、30 道随堂练习与 5 道离堂题",
+      "unitCount": 5,
+      "exerciseCount": 50,
+      "hasWriting": true,
+      "tags": [
+        "音乐",
+        "感谢信",
+        "邀请函",
+        "话题写作",
+        "范文精讲",
+        "同伴互评"
+      ],
+      "href": "papers/feel-the-rhythm/index.html"
     }
   ]
 }
